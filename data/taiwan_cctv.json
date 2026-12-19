@@ -253890,6 +253890,41 @@
     "lastChecked": ""
   },
   {
+    "cctvId": "64000C000332",
+    "type": "city",
+    "layerType": "city",
+    "city": "高雄市",
+    "cctvName": "新台17線、緯六路",
+    "locationName": "新台17線、緯六路",
+    "roadId": "620500E",
+    "roadName": "台17線",
+    "region": "南部",
+    "direction": "SW",
+    "km": 0.0,
+    "mileage": null,
+    "lat": 22.69733,
+    "lng": 120.2864,
+    "latitude": 22.69733,
+    "longitude": 120.2864,
+    "sources": [
+      {
+        "id": "src-city-primary",
+        "name": "高雄市 即時路況串流",
+        "type": "snapshot",
+        "url": "https://cctv5.itc.tbkc.gov.tw/stream/?n=Cam065",
+        "quality": "480p",
+        "isPrimary": true
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv5.itc.tbkc.gov.tw/stream/?n=Cam065",
+    "videoUrl": "https://cctv5.itc.tbkc.gov.tw/stream/?n=Cam065",
+    "videoImageURL": "https://cctv5.itc.tbkc.gov.tw/stream/?n=Cam065",
+    "snapshotUrl": "https://cctv5.itc.tbkc.gov.tw/stream/?n=Cam065",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
     "cctvId": "64000C000333",
     "type": "city",
     "layerType": "city",
