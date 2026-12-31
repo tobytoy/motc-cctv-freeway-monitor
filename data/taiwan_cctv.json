@@ -42828,49 +42828,6 @@
     "lastChecked": ""
   },
   {
-    "cctvId": "CCTV-N3-S-242.818-M",
-    "type": "freeway",
-    "layerType": "freeway",
-    "city": "跨區/國道",
-    "cctvName": "國道3號",
-    "locationName": "國道3號",
-    "roadId": "000030",
-    "roadName": "國道3號",
-    "region": "中部",
-    "direction": "南向",
-    "km": 0.0,
-    "mileage": null,
-    "lat": 23.80387,
-    "lng": 120.69804,
-    "latitude": 23.80387,
-    "longitude": 120.69804,
-    "sources": [
-      {
-        "id": "src-freeway-hls",
-        "name": "國道高速公路 HLS 串流",
-        "type": "hls",
-        "url": "https://cctv.freeway.gov.tw/live/CCTV-N3-S-242.818-M.m3u8",
-        "quality": "720p",
-        "isPrimary": false
-      },
-      {
-        "id": "src-freeway-mjpg",
-        "name": "高公局即時 MJPEG 輪播",
-        "type": "mjpg",
-        "url": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=597",
-        "quality": "480p",
-        "isPrimary": true
-      }
-    ],
-    "activeSourceIndex": 0,
-    "videoStreamURL": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=597",
-    "videoUrl": "https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=597",
-    "videoImageURL": "https://cctv.freeway.gov.tw/live/CCTV-N3-S-242.818-M.m3u8",
-    "snapshotUrl": "https://cctv.freeway.gov.tw/live/CCTV-N3-S-242.818-M.m3u8",
-    "status": "online",
-    "lastChecked": ""
-  },
-  {
     "cctvId": "CCTV-N3-S-247.845-M",
     "type": "freeway",
     "layerType": "freeway",
@@ -87333,6 +87290,49 @@
     "lastChecked": ""
   },
   {
+    "cctvId": "CCTV-12-0030-022-01",
+    "type": "highway",
+    "layerType": "highway",
+    "city": "公路局省道",
+    "cctvName": "三峽區介壽路一段(N)",
+    "locationName": "三峽區介壽路一段(N)",
+    "roadId": "401100",
+    "roadName": "110",
+    "region": "北部",
+    "direction": "西向",
+    "km": 0.0,
+    "mileage": null,
+    "lat": 24.93029,
+    "lng": 121.3796,
+    "latitude": 24.93029,
+    "longitude": 121.3796,
+    "sources": [
+      {
+        "id": "src-thb-primary",
+        "name": "公路局省道主訊號",
+        "type": "snapshot",
+        "url": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400",
+        "quality": "480p",
+        "isPrimary": true
+      },
+      {
+        "id": "src-thb-backup",
+        "name": "公路局備援快照",
+        "type": "snapshot",
+        "url": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400/snapshot",
+        "quality": "SD",
+        "isPrimary": false
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400",
+    "videoUrl": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400",
+    "videoImageURL": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400/snapshot",
+    "snapshotUrl": "https://cctv-ss02.thb.gov.tw:443/T3-22K+400/snapshot",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
     "cctvId": "CCTV-11-0090-037-001",
     "type": "highway",
     "layerType": "highway",
@@ -99502,6 +99502,49 @@
     "lastChecked": ""
   },
   {
+    "cctvId": "CCTV-16-0610-062-037",
+    "type": "highway",
+    "layerType": "highway",
+    "city": "公路局省道",
+    "cctvName": "台61線62K+000(順)",
+    "locationName": "台61線62K+000(順)",
+    "roadId": "100610",
+    "roadName": "台61線",
+    "region": "北部",
+    "direction": "南向",
+    "km": 62.0,
+    "mileage": "62.0K",
+    "lat": 24.88682,
+    "lng": 120.957,
+    "latitude": 24.88682,
+    "longitude": 120.957,
+    "sources": [
+      {
+        "id": "src-thb-primary",
+        "name": "公路局省道主訊號",
+        "type": "snapshot",
+        "url": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)",
+        "quality": "480p",
+        "isPrimary": true
+      },
+      {
+        "id": "src-thb-backup",
+        "name": "公路局備援快照",
+        "type": "snapshot",
+        "url": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)/snapshot",
+        "quality": "SD",
+        "isPrimary": false
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)",
+    "videoUrl": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)",
+    "videoImageURL": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)/snapshot",
+    "snapshotUrl": "https://cctv-ss08.thb.gov.tw:443/T61-62K+000(S)/snapshot",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
     "cctvId": "CCTV-16-0610-062-021",
     "type": "highway",
     "layerType": "highway",
@@ -104705,6 +104748,49 @@
     "lastChecked": ""
   },
   {
+    "cctvId": "CCTV-23-0170-020-001",
+    "type": "highway",
+    "layerType": "highway",
+    "city": "公路局省道",
+    "cctvName": "伸港鄉中興路三段(逆樁)",
+    "locationName": "伸港鄉中興路三段(逆樁)",
+    "roadId": "300170",
+    "roadName": "台17線",
+    "region": "中部",
+    "direction": "南向",
+    "km": 0.0,
+    "mileage": null,
+    "lat": 24.171519,
+    "lng": 120.493759,
+    "latitude": 24.171519,
+    "longitude": 120.493759,
+    "sources": [
+      {
+        "id": "src-thb-primary",
+        "name": "公路局省道主訊號",
+        "type": "snapshot",
+        "url": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900",
+        "quality": "480p",
+        "isPrimary": true
+      },
+      {
+        "id": "src-thb-backup",
+        "name": "公路局備援快照",
+        "type": "snapshot",
+        "url": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900/snapshot",
+        "quality": "SD",
+        "isPrimary": false
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900",
+    "videoUrl": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900",
+    "videoImageURL": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900/snapshot",
+    "snapshotUrl": "https://cctv-ss08.thb.gov.tw:443/T17-020K+900/snapshot",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
     "cctvId": "CCTV-23-0170-028-001",
     "type": "highway",
     "layerType": "highway",
@@ -109134,13 +109220,13 @@
     "lastChecked": ""
   },
   {
-    "cctvId": "CCTV-24-0160-009-001",
+    "cctvId": "CCTV-24-0160-009-002",
     "type": "highway",
     "layerType": "highway",
     "city": "南投縣",
     "cctvName": "南投縣集集鎮名水路二段集成砂石場前台16線路口(順樁)",
     "locationName": "南投縣集集鎮名水路二段集成砂石場前台16線路口(順樁)",
-    "roadId": "300160",
+    "roadId": "652450M",
     "roadName": "台16線",
     "region": "中部",
     "direction": "東向",
@@ -125959,10 +126045,10 @@
     "direction": "南向",
     "km": 422.0,
     "mileage": "422.0K",
-    "lat": 22.326123,
-    "lng": 120.892233,
-    "latitude": 22.326123,
-    "longitude": 120.892233,
+    "lat": 22.326077,
+    "lng": 120.892201,
+    "latitude": 22.326077,
+    "longitude": 120.892201,
     "sources": [
       {
         "id": "src-thb-primary",
@@ -162669,6 +162755,49 @@
     "lastChecked": ""
   },
   {
+    "cctvId": "CCTV-42-0090-116-003",
+    "type": "highway",
+    "layerType": "highway",
+    "city": "公路局省道",
+    "cctvName": "台9線116K+830",
+    "locationName": "台9線116K+830",
+    "roadId": "300094",
+    "roadName": "台9線",
+    "region": "東部",
+    "direction": "南向",
+    "km": 116.0,
+    "mileage": "116.0K",
+    "lat": 24.494922,
+    "lng": 121.83496,
+    "latitude": 24.494922,
+    "longitude": 121.83496,
+    "sources": [
+      {
+        "id": "src-thb-primary",
+        "name": "公路局省道主訊號",
+        "type": "snapshot",
+        "url": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830",
+        "quality": "480p",
+        "isPrimary": true
+      },
+      {
+        "id": "src-thb-backup",
+        "name": "公路局備援快照",
+        "type": "snapshot",
+        "url": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830/snapshot",
+        "quality": "SD",
+        "isPrimary": false
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830",
+    "videoUrl": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830",
+    "videoImageURL": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830/snapshot",
+    "snapshotUrl": "https://cctv-ss07.thb.gov.tw:443/T9-116K+830/snapshot",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
     "cctvId": "CCTV-42-0090-123-005",
     "type": "highway",
     "layerType": "highway",
@@ -164788,10 +164917,10 @@
     "direction": "南向",
     "km": 144.0,
     "mileage": "144.0K",
-    "lat": 22.876602,
-    "lng": 121.229598,
-    "latitude": 22.876602,
-    "longitude": 121.229598,
+    "lat": 22.876536,
+    "lng": 121.22956,
+    "latitude": 22.876536,
+    "longitude": 121.22956,
     "sources": [
       {
         "id": "src-thb-primary",
@@ -183493,10 +183622,10 @@
     "direction": "南向",
     "km": 422.0,
     "mileage": "422.0K",
-    "lat": 22.32617,
-    "lng": 120.89226,
-    "latitude": 22.32617,
-    "longitude": 120.89226,
+    "lat": 22.32624,
+    "lng": 120.89219,
+    "latitude": 22.32624,
+    "longitude": 120.89219,
     "sources": [
       {
         "id": "src-thb-primary",
@@ -185240,6 +185369,49 @@
     "videoUrl": "https://cctv-ss08.thb.gov.tw:443/T61-0K+000",
     "videoImageURL": "https://cctv-ss08.thb.gov.tw:443/T61-0K+000/snapshot",
     "snapshotUrl": "https://cctv-ss08.thb.gov.tw:443/T61-0K+000/snapshot",
+    "status": "online",
+    "lastChecked": ""
+  },
+  {
+    "cctvId": "CCTV-14-0620-000-012",
+    "type": "highway",
+    "layerType": "highway",
+    "city": "公路局省道",
+    "cctvName": "台62線0K+563(逆)",
+    "locationName": "台62線0K+563(逆)",
+    "roadId": "100620",
+    "roadName": "台62線",
+    "region": "北部",
+    "direction": "西向",
+    "km": 0.0,
+    "mileage": null,
+    "lat": 25.13818,
+    "lng": 121.70229,
+    "latitude": 25.13818,
+    "longitude": 121.70229,
+    "sources": [
+      {
+        "id": "src-thb-primary",
+        "name": "公路局省道主訊號",
+        "type": "snapshot",
+        "url": "https://cctv-ss02.thb.gov.tw/T62-0K+563",
+        "quality": "480p",
+        "isPrimary": true
+      },
+      {
+        "id": "src-thb-backup",
+        "name": "公路局備援快照",
+        "type": "snapshot",
+        "url": "https://cctv-ss02.thb.gov.tw/T62-0K+563/snapshot",
+        "quality": "SD",
+        "isPrimary": false
+      }
+    ],
+    "activeSourceIndex": 0,
+    "videoStreamURL": "https://cctv-ss02.thb.gov.tw/T62-0K+563",
+    "videoUrl": "https://cctv-ss02.thb.gov.tw/T62-0K+563",
+    "videoImageURL": "https://cctv-ss02.thb.gov.tw/T62-0K+563/snapshot",
+    "snapshotUrl": "https://cctv-ss02.thb.gov.tw/T62-0K+563/snapshot",
     "status": "online",
     "lastChecked": ""
   },
